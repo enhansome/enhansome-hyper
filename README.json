@@ -21,7 +21,7 @@
                 "open_issues": 4,
                 "owner": "dylanaraps",
                 "repo": "wal",
-                "stars": 738,
+                "stars": 739,
                 "topics": [
                   "changing-colorschemes",
                   "colorscheme",
@@ -58,7 +58,7 @@
             "open_issues": 1,
             "owner": "mbadolato",
             "repo": "iTerm2-Color-Schemes",
-            "stars": 27342,
+            "stars": 27341,
             "topics": [
               "color-scheme",
               "freebsd-vt",
@@ -198,7 +198,7 @@
             "open_issues": 159,
             "owner": "morhetz",
             "repo": "gruvbox",
-            "stars": 15850,
+            "stars": 15849,
             "topics": []
           },
           "first_seen": "2026-08-28T16:53:12.003Z"
@@ -266,7 +266,7 @@
             "open_issues": 2,
             "owner": "fxn",
             "repo": "vim-monochrome",
-            "stars": 325,
+            "stars": 326,
             "topics": []
           },
           "first_seen": "2026-08-28T16:53:12.003Z"
@@ -361,7 +361,7 @@
             "open_issues": 1,
             "owner": "mbadolato",
             "repo": "iTerm2-Color-Schemes",
-            "stars": 27342,
+            "stars": 27341,
             "topics": [
               "color-scheme",
               "freebsd-vt",
@@ -429,7 +429,7 @@
             "open_issues": 159,
             "owner": "morhetz",
             "repo": "gruvbox",
-            "stars": 15850,
+            "stars": 15849,
             "topics": []
           },
           "first_seen": "2026-08-28T16:53:12.003Z"
@@ -544,7 +544,7 @@
             "language": "QML",
             "license": null,
             "last_commit": "2026-05-31T10:12:54Z",
-            "open_issues": 578,
+            "open_issues": 579,
             "owner": "Swordfish90",
             "repo": "cool-retro-term",
             "stars": 26602,
@@ -596,7 +596,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:30:11.800Z",
+    "last_updated": "2026-11-29T13:42:27.424Z",
     "original_repository_info": {
       "archived": false,
       "description": "🖥 Delightful Hyper plugins, themes, and resources",
@@ -608,7 +608,7 @@
       "open_issues": 23,
       "owner": "bnb",
       "repo": "awesome-hyper",
-      "stars": 11027,
+      "stars": 11029,
       "topics": [
         "awesome",
         "awesome-list",
